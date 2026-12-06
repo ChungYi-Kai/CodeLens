@@ -83,8 +83,7 @@ streamlit run app.py
 
 ```
 CodeLens/
-├── plan-m0.md                  # M0 spec: what the first milestone covers
-├── plan-m1-m4.md               # M1–M4 design: flow, suggestions, knowledge base, web app
+├── plan.md                       # Project plan: how it works, M0–M4, what's left (bilingual)
 ├── README.md                   # this file
 ├── requirements.txt            # tree-sitter, tree-sitter-cpp
 ├── requirements-web.txt        # streamlit (web UI only)
