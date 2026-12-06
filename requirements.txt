@@ -1,2 +1,5 @@
+# Core (parsing) + web UI. Hugging Face Spaces installs this file, so
+# streamlit must be listed here, not only in requirements-web.txt.
 tree-sitter
 tree-sitter-cpp
+streamlit
