@@ -40,8 +40,12 @@ class _Visitor(ast.NodeVisitor):
             name = func.attr
         if name:
             self.functions_called.append(CallInfo(name=name, line=node.lineno))
-        # Visit the arguments, but NOT node.func: the function being called
-        # is a call, not a variable.
+        # Visit the object of a method call (e.g. `text` in text.split()),
+        # and any chained calls (e.g. the inner strip() in a.strip().lower()),
+        # but NOT a plain function name: the function being called is a call,
+        # not a variable.
+        if isinstance(func, ast.Attribute):
+            self.visit(func.value)
         for arg in node.args:
             self.visit(arg)
         for kw in node.keywords:

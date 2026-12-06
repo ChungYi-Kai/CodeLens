@@ -1,0 +1,2 @@
+# Web UI dependencies (M4). The core still only needs requirements.txt.
+streamlit
